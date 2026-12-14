@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>OmniStu Dine - how a table works, start to paid</title>
+<style>
+  :root {
+    --ink: #14161a;
+    --muted: #5b6472;
+    --line: #e6e8ec;
+    --bg: #fbfaf8;
+    --card: #ffffff;
+    --accent: #b23a12;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { max-width: 720px; }
+  .kicker {
+    font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin: 0 0 10px;
+  }
+  h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .lede { font-size: clamp(16px, 2.2vw, 19px); color: var(--muted); margin: 0 0 8px; }
+  .fineprint { font-size: 13px; color: var(--muted); margin: 14px 0 0; }
+
+  .steps { display: grid; gap: 22px; margin: 36px 0 8px; }
+  @media (min-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } }
+
+  .step {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 20px; display: flex; flex-direction: column; gap: 14px;
+  }
+  .step-head { display: flex; align-items: baseline; gap: 12px; }
+  .num {
+    flex: none; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--ink); color: #fff; font-size: 14px; font-weight: 700;
+    display: inline-flex; align-items: center; justify-content: center;
+    transform: translateY(2px);
+  }
+  .step h2 { font-size: 18px; margin: 0; line-height: 1.3; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
+  .shot { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .shot img { display: block; width: 100%; height: auto; }
+  .phone { max-width: 300px; margin: 0 auto; }
+
+  .cta {
+    margin: 40px 0 0; padding: 26px; border-radius: 16px; background: var(--ink); color: #fff;
+  }
+  .cta h2 { margin: 0 0 8px; font-size: 20px; }
+  .cta p { margin: 0 0 18px; color: #c9ced8; font-size: 15px; }
+  .btn {
+    display: inline-block; background: #f0b429; color: #14161a; text-decoration: none;
+    font-weight: 700; font-size: 16px; padding: 14px 24px; border-radius: 10px;
+  }
+  .btn:hover { background: #ffc94d; }
+  .wake { margin: 14px 0 0; font-size: 13px; color: #9aa2af; }
+
+  footer { margin: 36px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header>
+    <p class="kicker">OmniStu Dine</p>
+    <h1>One table, start to paid.</h1>
+    <p class="lede">Four screenshots from a live demo restaurant, in the order a service runs: the guest orders from the table QR, the kitchen sees the ticket, the bill splits, the guest pays at the table.</p>
+    <p class="fineprint">Real screens from the running product, captured on a test build with sample data. Nothing here is a mockup.</p>
+  </header>
+
+  <section class="steps">
+
+    <article class="step">
+      <div class="step-head"><span class="num">1</span><h2>The guest scans the table QR and orders</h2></div>
+      <p>Menu, prices and the running total on the guest's own phone. No app to install, no account to create.</p>
+      <div class="shot phone"><img src="img/step1-qr-order.jpg" alt="Guest ordering page for Table 1, with the menu and an Add button" loading="lazy" width="780" height="1688"></div>
+    </article>
+
+    <article class="step">
+      <div class="step-head"><span class="num">2</span><h2>The ticket reaches the kitchen by itself</h2></div>
+      <p>Table, items and elapsed time on the kitchen board the moment the order is placed. Staff tap Start, then Ready.</p>
+      <div class="shot"><img src="img/step2-kitchen.jpg" alt="Kitchen display showing ticket number 20 for Table 1" loading="lazy" width="780" height="396"></div>
+    </article>
+
+    <article class="step">
+      <div class="step-head"><span class="num">3</span><h2>The bill splits into equal parts</h2></div>
+      <p>Each part is tracked on its own, paid or unpaid, and the table closes only when nothing is left owing.</p>
+      <div class="shot"><img src="img/step3-split.jpg" alt="Floor board showing Table 1 with a bill split into two parts" loading="lazy" width="780" height="396"></div>
+    </article>
+
+    <article class="step">
+      <div class="step-head"><span class="num">4</span><h2>The guest pays at the table</h2></div>
+      <p>The amount due, on the guest's phone, paid without queueing at a till. In the demo this payment is simulated - see the note below.</p>
+      <div class="shot phone"><img src="img/step4-pay.jpg" alt="Guest pay page showing the amount due and a simulated payment button" loading="lazy" width="780" height="1688"></div>
+    </article>
+
+  </section>
+
+  <section class="cta">
+    <h2>Open the live demo</h2>
+    <p>One click gives you your own restaurant: a menu, a table with a QR code, the kitchen board, the floor board, bills and payments. Nobody else sees it, and it deletes itself.</p>
+    <a class="btn" href="https://omnistu-dine-demo.onrender.com/try" rel="noopener">Open the live demo</a>
+    <p class="wake">The demo runs on a free instance that sleeps when nobody is using it. If it has been idle, the first page can take up to a minute to open - it is waking up, not broken.</p>
+  </section>
+
+  <footer>
+    <p>Payments in the demo are simulated. No card, UPI or payment provider is involved, and no money moves.</p>
+    <p>Demo restaurants and their data are deleted automatically.</p>
+  </footer>
+
+</main>
+</body>
+</html>
