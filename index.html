@@ -33,8 +33,7 @@
   .lede { font-size: clamp(16px, 2.2vw, 19px); color: var(--muted); margin: 0 0 8px; }
   .fineprint { font-size: 13px; color: var(--muted); margin: 14px 0 0; }
 
-  .steps { display: grid; gap: 22px; margin: 36px 0 8px; }
-  @media (min-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } }
+  .steps { display: grid; gap: 22px; margin: 36px 0 8px; max-width: 760px; }
 
   .step {
     background: var(--card); border: 1px solid var(--line); border-radius: 16px;
@@ -51,7 +50,7 @@
   .step p { margin: 0; color: var(--muted); font-size: 15px; }
   .shot { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
   .shot img { display: block; width: 100%; height: auto; }
-  .phone { max-width: 300px; margin: 0 auto; }
+  .phone { max-width: 320px; margin: 0 auto; }
 
   .cta {
     margin: 40px 0 0; padding: 26px; border-radius: 16px; background: var(--ink); color: #fff;
